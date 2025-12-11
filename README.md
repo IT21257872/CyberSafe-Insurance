@@ -20,8 +20,9 @@ A comprehensive risk assessment platform that combines CVSS score prediction, in
 - Interactive risk assessment dashboard
 - Vulnerability trend analysis
 - Risk distribution visualization
+- Cyber Insurance premium calculation
 - Comprehensive reporting
-
+  
 ## Quick Start
 
 ### Option 1: Docker Compose (Recommended)
